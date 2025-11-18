@@ -1,0 +1,7 @@
+{
+  "service_name": "distributed-config-sync",
+  "refresh_interval": 30,
+  "feature_flags": {
+    "beta_mode": false
+  }
+}
